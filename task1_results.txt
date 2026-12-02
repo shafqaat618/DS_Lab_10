@@ -1,0 +1,20 @@
+TASK 1: KNN SUBSCRIPTION CLASSIFIER
+==========================================
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+Selected numeric columns: age, balance
+Selected categorical columns: job, housing
+KNN neighbors: 3
+
+Confusion matrix (rows = actual, columns = predicted):
+[[756  45]
+ [ 97   7]]
+Precision: 0.135
+Recall:    0.067
+F1-score:  0.090
+ROC-AUC:  0.532
+
+False Positive (FP): The model predicts that a customer will subscribe
+when the customer actually does not subscribe.
+False Negative (FN): The model predicts that a customer will not subscribe
+when the customer actually subscribes.

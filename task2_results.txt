@@ -1,0 +1,34 @@
+TASK 2: DECISION TREE CLIENT CLASSIFIER
+============================================
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+Numeric columns: balance, campaign
+Categorical columns: education, marital
+
+DECISION TREE - MAX DEPTH 4
+-----------------------------------
+Confusion matrix (rows = actual, columns = predicted):
+[[800   1]
+ [104   0]]
+Precision: 0.000
+Recall:    0.000
+F1-score:  0.000
+ROC-AUC:  0.531
+
+DECISION TREE - MAX DEPTH 8
+-----------------------------------
+Confusion matrix (rows = actual, columns = predicted):
+[[788  13]
+ [104   0]]
+Precision: 0.000
+Recall:    0.000
+F1-score:  0.000
+ROC-AUC:  0.561
+
+COMPARISON
+Depth | F1-score | ROC-AUC
+------|----------|--------
+    4 | 0.000    | 0.531
+    8 | 0.000    | 0.561
+
+Test F1 comparison: Depth 4 has the better test F1-score (0.000).

@@ -1,0 +1,36 @@
+TASK 3: FAIR COMPARISON OF TWO CLASSIFIERS
+================================================
+Dataset rows: 4521
+Training rows (60%): 2712
+Validation rows (20%): 904
+Test rows (20%): 905
+
+VALIDATION RESULTS FOR SIX CANDIDATE MODELS
+------------------------------------------------
+Candidate model | Validation F1-score
+----------------|--------------------
+KNN (n_neighbors=3) | 0.149
+KNN (n_neighbors=5) | 0.092
+KNN (n_neighbors=9) | 0.052
+Decision Tree (max_depth=3) | 0.034
+Decision Tree (max_depth=5) | 0.067
+Decision Tree (max_depth=8) | 0.115
+
+Selected classifier: KNN (n_neighbors=3)
+Best validation F1-score: 0.149
+
+FINAL TEST RESULTS (selected model only)
+------------------------------------------
+Confusion matrix (rows = actual, columns = predicted):
+[[779  22]
+ [ 91  13]]
+Precision: 0.371
+Recall:    0.125
+F1-score:  0.187
+ROC-AUC:  0.583
+
+Conclusion:
+False negatives are customers who actually subscribe but are predicted as
+non-subscribers. Recall measures how many actual subscribers the model finds.
+A higher recall means fewer actual subscribers are missed, which is important
+when the bank wants to identify as many potential subscribers as possible.
